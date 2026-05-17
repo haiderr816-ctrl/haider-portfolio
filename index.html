@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Haider Ali Khan — Developer Portfolio</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230f766e'/><text y='.9em' font-size='70' x='15'>H</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=SF+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ══ BOOT SCREEN ════════════════════════════════════════ -->
+  <div class="boot-screen" id="boot-screen">
+    <div class="boot-logo">H</div>
+    <div class="boot-name">Haider Ali Khan</div>
+    <div class="boot-bar-wrap">
+      <div class="boot-bar" id="boot-bar"></div>
+    </div>
+    <div class="boot-text">Loading portfolio...</div>
+  </div>
+
+  <!-- ══ DESKTOP ════════════════════════════════════════════ -->
+  <div class="desktop" id="desktop" style="display:none;">
+
+    <!-- MENU BAR -->
+    <div class="menubar">
+      <div class="menubar-left">
+        <span class="apple-logo">⬡</span>
+        <span class="menu-item active">Haider.dev</span>
+        <span class="menu-item">File</span>
+        <span class="menu-item">Projects</span>
+        <span class="menu-item">Contact</span>
+      </div>
+      <div class="menubar-right">
+        <span class="menu-status">🟢 Available for hire</span>
+        <span class="menu-divider">|</span>
+        <span id="menu-time">--:-- --</span>
+      </div>
+    </div>
+
+    <!-- WALLPAPER -->
+    <div class="wallpaper">
+      <div class="orb w-orb-1"></div>
+      <div class="orb w-orb-2"></div>
+      <div class="orb w-orb-3"></div>
+      <div class="orb w-orb-4"></div>
+      <!-- Stars -->
+      <div class="wstar" style="top:10%;left:20%;animation-delay:.2s"></div>
+      <div class="wstar" style="top:30%;left:70%;animation-delay:.7s"></div>
+      <div class="wstar" style="top:60%;left:40%;animation-delay:1.2s"></div>
+      <div class="wstar" style="top:80%;left:85%;animation-delay:.4s"></div>
+      <div class="wstar" style="top:20%;left:90%;animation-delay:1.5s"></div>
+      <div class="wstar" style="top:75%;left:15%;animation-delay:.9s"></div>
+      <div class="wstar" style="top:45%;left:55%;animation-delay:1.8s"></div>
+    </div>
+
+    <!-- DESKTOP ICONS -->
+    <div class="desktop-icons" id="desktop-icons">
+
+      <div class="desk-icon" onclick="openWindow('about')">
+        <div class="desk-icon-img" style="background:linear-gradient(135deg,#0f766e,#14b8a6);">👤</div>
+        <span class="desk-icon-label">About Me</span>
+      </div>
+
+      <div class="desk-icon" onclick="openWindow('projects')">
+        <div class="desk-icon-img" style="background:linear-gradient(135deg,#1d4ed8,#60a5fa);">💼</div>
+        <span class="desk-icon-label">Projects</span>
+      </div>
+
+      <div class="desk-icon" onclick="openWindow('skills')">
+        <div class="desk-icon-img" style="background:linear-gradient(135deg,#ea580c,#fb923c);">⚡</div>
+        <span class="desk-icon-label">Skills</span>
+      </div>
+
+      <div class="desk-icon" onclick="openWindow('contact')">
+        <div class="desk-icon-img" style="background:linear-gradient(135deg,#16a34a,#4ade80);">📧</div>
+        <span class="desk-icon-label">Contact</span>
+      </div>
+
+      <div class="desk-icon" onclick="openWindow('experience')">
+        <div class="desk-icon-img" style="background:linear-gradient(135deg,#7c3aed,#a78bfa);">📋</div>
+        <span class="desk-icon-label">Experience</span>
+      </div>
+
+      <div class="desk-icon" onclick="window.open('https://github.com/haiderr816-ctrl','_blank')">
+        <div class="desk-icon-img" style="background:linear-gradient(135deg,#0f172a,#334155);">⬡</div>
+        <span class="desk-icon-label">GitHub</span>
+      </div>
+
+    </div>
+
+    <!-- WINDOWS CONTAINER -->
+    <div id="windows-container"></div>
+
+    <!-- DOCK -->
+    <div class="dock">
+      <div class="dock-item" onclick="openWindow('about')" title="About Me">👤</div>
+      <div class="dock-item" onclick="openWindow('projects')" title="Projects">💼</div>
+      <div class="dock-item" onclick="openWindow('skills')" title="Skills">⚡</div>
+      <div class="dock-item" onclick="openWindow('contact')" title="Contact">📧</div>
+      <div class="dock-divider"></div>
+      <div class="dock-item" onclick="window.open('https://github.com/haiderr816-ctrl','_blank')" title="GitHub">⬡</div>
+      <div class="dock-item" onclick="window.open('mailto:haiderr816@gmail.com')" title="Email">✉️</div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
